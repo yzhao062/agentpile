@@ -1,19 +1,19 @@
 {
   "row": "ingest-phoenix",
-  "status": "passing",
-  "reason": null,
+  "status": "stale",
+  "reason": "check failed",
   "last_run": {
     "row": "ingest-phoenix",
-    "outcome": "success",
+    "outcome": "failure",
     "revision": "c8095e2d96e83271f9acd7701ad20cbdca6b399f",
-    "date": "2026-11-30",
-    "run": "https://github.com/yzhao062/agentpile/actions/runs/46504867725",
-    "run_id": 46504867725,
+    "date": "2026-12-07",
+    "run": "https://github.com/yzhao062/agentpile/actions/runs/47915962229",
+    "run_id": 47915962229,
     "run_attempt": 1,
     "event": "schedule",
     "versions": {
-      "arize-phoenix": "20.24.0",
-      "agentpile": "0.3.1"
+      "arize-phoenix": null,
+      "agentpile": null
     },
     "covers": [
       "examples/integrations/view-otlp",
