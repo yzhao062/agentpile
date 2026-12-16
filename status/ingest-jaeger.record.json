@@ -1,35 +1,16 @@
 {
   "row": "ingest-jaeger",
-  "status": "stale",
-  "reason": "check failed",
+  "status": "passing",
+  "reason": null,
   "last_run": {
     "row": "ingest-jaeger",
-    "outcome": "failure",
-    "revision": "c8095e2d96e83271f9acd7701ad20cbdca6b399f",
-    "date": "2026-12-15",
-    "run": "https://github.com/yzhao062/agentpile/actions/runs/49457481807",
-    "run_id": 49457481807,
-    "run_attempt": 1,
-    "event": "schedule",
-    "versions": {
-      "agentpile": null,
-      "jaeger": "2.22.0"
-    },
-    "covers": [
-      "examples/integrations/view-otlp",
-      "src/agentpile"
-    ],
-    "fingerprint": "f5835b55104c6715ea48a1967e9427413ad67afecd9aa589a860dcf09eecfbce"
-  },
-  "last_passing_run": {
-    "row": "ingest-jaeger",
     "outcome": "success",
-    "revision": "c8095e2d96e83271f9acd7701ad20cbdca6b399f",
-    "date": "2026-11-30",
-    "run": "https://github.com/yzhao062/agentpile/actions/runs/46504867725",
-    "run_id": 46504867725,
+    "revision": "f5be0021077c48db5a8ce966f032212689249490",
+    "date": "2026-12-16",
+    "run": "https://github.com/yzhao062/agentpile/actions/runs/49745474032",
+    "run_id": 49745474032,
     "run_attempt": 1,
-    "event": "schedule",
+    "event": "workflow_dispatch",
     "versions": {
       "agentpile": "0.3.1",
       "jaeger": "2.22.0"
@@ -38,6 +19,25 @@
       "examples/integrations/view-otlp",
       "src/agentpile"
     ],
-    "fingerprint": "f5835b55104c6715ea48a1967e9427413ad67afecd9aa589a860dcf09eecfbce"
+    "fingerprint": "2c5749c7c62ac27316e582117773e50b0cae5766ffbb8b6fb8172f6e4b6ddb30"
+  },
+  "last_passing_run": {
+    "row": "ingest-jaeger",
+    "outcome": "success",
+    "revision": "f5be0021077c48db5a8ce966f032212689249490",
+    "date": "2026-12-16",
+    "run": "https://github.com/yzhao062/agentpile/actions/runs/49745474032",
+    "run_id": 49745474032,
+    "run_attempt": 1,
+    "event": "workflow_dispatch",
+    "versions": {
+      "agentpile": "0.3.1",
+      "jaeger": "2.22.0"
+    },
+    "covers": [
+      "examples/integrations/view-otlp",
+      "src/agentpile"
+    ],
+    "fingerprint": "2c5749c7c62ac27316e582117773e50b0cae5766ffbb8b6fb8172f6e4b6ddb30"
   }
 }

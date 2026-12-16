@@ -7,10 +7,10 @@
     "outcome": "success",
     "revision": "f5be0021077c48db5a8ce966f032212689249490",
     "date": "2026-12-16",
-    "run": "https://github.com/yzhao062/agentpile/actions/runs/49745470988",
-    "run_id": 49745470988,
+    "run": "https://github.com/yzhao062/agentpile/actions/runs/49745474032",
+    "run_id": 49745474032,
     "run_attempt": 1,
-    "event": "push",
+    "event": "workflow_dispatch",
     "versions": {
       "opentelemetry-proto": "1.45.1",
       "protobuf": "7.36.2"
@@ -26,10 +26,10 @@
     "outcome": "success",
     "revision": "f5be0021077c48db5a8ce966f032212689249490",
     "date": "2026-12-16",
-    "run": "https://github.com/yzhao062/agentpile/actions/runs/49745470988",
-    "run_id": 49745470988,
+    "run": "https://github.com/yzhao062/agentpile/actions/runs/49745474032",
+    "run_id": 49745474032,
     "run_attempt": 1,
-    "event": "push",
+    "event": "workflow_dispatch",
     "versions": {
       "opentelemetry-proto": "1.45.1",
       "protobuf": "7.36.2"
