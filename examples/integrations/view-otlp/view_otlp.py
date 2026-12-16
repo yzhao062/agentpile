@@ -9,8 +9,8 @@ and, with --send, query the platform for every trace.
     python examples/integrations/view-otlp/view_otlp.py tau_bench --limit 20   # your runs: a dataset name or a trace file
 
 Without --send the script only converts the runs and counts their spans. Add --send phoenix, jaeger, mlflow or langfuse to post them to a platform that
-is running; the script then prints the URL to open. Start the platform first (Phoenix and MLflow come from
-`pip install -r examples/integrations/view-otlp/requirements-ingest.txt`):
+is running; the script then prints the URL to open. Start the platform first (install Phoenix or MLflow in separate environments with
+`pip install -r examples/integrations/view-otlp/requirements-<platform>.txt`):
 
     phoenix serve                                                          # http://localhost:6006
     docker run -d -p 4318:4318 -p 16686:16686 jaegertracing/jaeger:2.22.0  # http://localhost:16686

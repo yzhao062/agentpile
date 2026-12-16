@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Ingestion check for one platform: start it locally, send the fixture runs with view_otlp.py --send, query them back,
-# and stop it. Run from the repository root after installing requirements.txt and requirements-ingest.txt.
+# and stop it. Run from the repository root after installing requirements.txt and, for Phoenix or MLflow, requirements-<platform>.txt.
 #   bash examples/integrations/view-otlp/ingest.sh phoenix|jaeger|mlflow
 # Jaeger runs as the jaegertracing/jaeger container, or as a binary when JAEGER_BIN points at one (with jaeger.yaml,
 # in memory). MLFLOW_PORT moves MLflow off 5000, which macOS gives to AirPlay.

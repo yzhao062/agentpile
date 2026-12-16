@@ -1,0 +1,2 @@
+# Python 3.12; checked 2026-12-15 on macOS arm64
+mlflow==3.17.2
