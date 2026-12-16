@@ -5,12 +5,12 @@
   "last_run": {
     "row": "train",
     "outcome": "success",
-    "revision": "c8095e2d96e83271f9acd7701ad20cbdca6b399f",
-    "date": "2026-12-15",
-    "run": "https://github.com/yzhao062/agentpile/actions/runs/49457481807",
-    "run_id": 49457481807,
+    "revision": "f5be0021077c48db5a8ce966f032212689249490",
+    "date": "2026-12-16",
+    "run": "https://github.com/yzhao062/agentpile/actions/runs/49745470988",
+    "run_id": 49745470988,
     "run_attempt": 1,
-    "event": "schedule",
+    "event": "push",
     "versions": {
       "datasets": "5.1.0",
       "transformers": "5.20.2",
@@ -28,17 +28,17 @@
       "examples/integrations/train",
       "src/agentpile"
     ],
-    "fingerprint": "ebeaddb867e1e1186df349a084c36bdcaefd5f094552ebb976d9cb7bf9b961ab"
+    "fingerprint": "62b10f707ba1ce3ceef6cf861ff94684ab85a329d7e5939e664c4998d9fda257"
   },
   "last_passing_run": {
     "row": "train",
     "outcome": "success",
-    "revision": "c8095e2d96e83271f9acd7701ad20cbdca6b399f",
-    "date": "2026-12-15",
-    "run": "https://github.com/yzhao062/agentpile/actions/runs/49457481807",
-    "run_id": 49457481807,
+    "revision": "f5be0021077c48db5a8ce966f032212689249490",
+    "date": "2026-12-16",
+    "run": "https://github.com/yzhao062/agentpile/actions/runs/49745470988",
+    "run_id": 49745470988,
     "run_attempt": 1,
-    "event": "schedule",
+    "event": "push",
     "versions": {
       "datasets": "5.1.0",
       "transformers": "5.20.2",
@@ -56,6 +56,6 @@
       "examples/integrations/train",
       "src/agentpile"
     ],
-    "fingerprint": "ebeaddb867e1e1186df349a084c36bdcaefd5f094552ebb976d9cb7bf9b961ab"
+    "fingerprint": "62b10f707ba1ce3ceef6cf861ff94684ab85a329d7e5939e664c4998d9fda257"
   }
 }

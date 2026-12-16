@@ -5,12 +5,12 @@
   "last_run": {
     "row": "view-otlp",
     "outcome": "success",
-    "revision": "c8095e2d96e83271f9acd7701ad20cbdca6b399f",
-    "date": "2026-12-15",
-    "run": "https://github.com/yzhao062/agentpile/actions/runs/49457481807",
-    "run_id": 49457481807,
+    "revision": "f5be0021077c48db5a8ce966f032212689249490",
+    "date": "2026-12-16",
+    "run": "https://github.com/yzhao062/agentpile/actions/runs/49745470988",
+    "run_id": 49745470988,
     "run_attempt": 1,
-    "event": "schedule",
+    "event": "push",
     "versions": {
       "opentelemetry-proto": "1.45.1",
       "protobuf": "7.36.2"
@@ -19,17 +19,17 @@
       "examples/integrations/view-otlp",
       "src/agentpile"
     ],
-    "fingerprint": "f5835b55104c6715ea48a1967e9427413ad67afecd9aa589a860dcf09eecfbce"
+    "fingerprint": "2c5749c7c62ac27316e582117773e50b0cae5766ffbb8b6fb8172f6e4b6ddb30"
   },
   "last_passing_run": {
     "row": "view-otlp",
     "outcome": "success",
-    "revision": "c8095e2d96e83271f9acd7701ad20cbdca6b399f",
-    "date": "2026-12-15",
-    "run": "https://github.com/yzhao062/agentpile/actions/runs/49457481807",
-    "run_id": 49457481807,
+    "revision": "f5be0021077c48db5a8ce966f032212689249490",
+    "date": "2026-12-16",
+    "run": "https://github.com/yzhao062/agentpile/actions/runs/49745470988",
+    "run_id": 49745470988,
     "run_attempt": 1,
-    "event": "schedule",
+    "event": "push",
     "versions": {
       "opentelemetry-proto": "1.45.1",
       "protobuf": "7.36.2"
@@ -38,6 +38,6 @@
       "examples/integrations/view-otlp",
       "src/agentpile"
     ],
-    "fingerprint": "f5835b55104c6715ea48a1967e9427413ad67afecd9aa589a860dcf09eecfbce"
+    "fingerprint": "2c5749c7c62ac27316e582117773e50b0cae5766ffbb8b6fb8172f6e4b6ddb30"
   }
 }
